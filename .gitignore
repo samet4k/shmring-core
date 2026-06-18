@@ -1,0 +1,14 @@
+build/
+out/
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+*.suo

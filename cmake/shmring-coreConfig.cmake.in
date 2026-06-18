@@ -1,0 +1,11 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+if(NOT WIN32)
+    set(_shmring_needs_rt TRUE)
+endif()
+
+include("${CMAKE_CURRENT_LIST_DIR}/shmring-coreTargets.cmake")
+
+check_required_components(shmring-core)
